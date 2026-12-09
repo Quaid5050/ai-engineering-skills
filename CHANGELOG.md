@@ -1,5 +1,21 @@
 # Changelog
 
+## quality 2.1.0 — 2026-12-10
+- New `design-fidelity` skill: UI follows the design exactly. Find every board and the flow before UI code, take real measurements from the design source, map values to tokens, build exactly while avoiding the listed drift traps, add a missing board to the design source first, and prove the match with same-size side-by-side images and a pixel diff against a threshold; departures are listed with reasons. References for design sources, web, cross-platform mobile, iOS and Android. Agents had kept inventing visuals while getting the logic right.
+- `code-review`: the design and UX dimension, the Quick checklist and the design pass require `design-fidelity` evidence for UI changes; missing evidence or an unlisted departure is `major`.
+
+## agents 2.1.0 — 2026-12-10
+- `reviewer` checks `design-fidelity` evidence on UI changes and rates its absence, or an unlisted departure, as `major`.
+
+## lifecycle 2.1.0 — 2026-12-10
+- `implement` routes any UI change from a design through `design-fidelity` and requires its evidence; `create-pr` collects it and adds a design-fidelity table to the description template.
+
+## mobile 2.1.0 — 2026-12-10
+- `design-to-screen` takes measurements from the design source, never invents a missing board in code, and proves the match with a pixel diff under the threshold per `design-fidelity`.
+
+## web 2.1.0 — 2026-12-10
+- `build-web-screen` and `add-web-page` prove the match with a side-by-side, a pixel diff under the threshold and a ticked measurement table per `design-fidelity`.
+
 ## Marketplace 2.0.0 — 2026-11-27
 Risk-based workflow, audit remediation and scoped capability expansion. Breaking workflow/gate changes use major versions; skill names and existing paths remain stable. See docs/remediation.md for implementation and evidence limits.
 

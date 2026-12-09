@@ -4,7 +4,7 @@ description: "Real-device test checklist for mobile changes that touch backgroun
 argument-hint: "[PR, branch or feature]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Device test

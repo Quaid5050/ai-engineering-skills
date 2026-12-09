@@ -4,7 +4,7 @@ description: "Change mobile background work safely — periodic sync, uploading 
 argument-hint: "[the background behaviour to add or change]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Background work

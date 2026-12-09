@@ -1,4 +1,4 @@
-# agents 2.0.0
+# agents 2.1.0
 
 Independent subagents that work from a short brief: architect (design review before code, Structural/High-risk work only), reviewer (diff review at the task's tier, delta re-reviews), tester (fills test gaps, failure paths first).
 

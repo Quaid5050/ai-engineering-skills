@@ -4,7 +4,7 @@ description: "Ship merged work to users safely — decide the release path per c
 argument-hint: "[what to ship: PRs, a version, or hotfix <PR>]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Release

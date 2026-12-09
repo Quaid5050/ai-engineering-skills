@@ -4,7 +4,7 @@ description: "Record a bug as an issue with a fixed template — symptom-style t
 argument-hint: "[description | error link | user report | --parent <epic> …]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # File bug

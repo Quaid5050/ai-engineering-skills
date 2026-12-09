@@ -4,7 +4,7 @@ description: "Fix a bug end to end — reuse or run the investigation (reuse exi
 argument-hint: "[bug issue, investigation report path, or description]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Bugfix

@@ -1,4 +1,4 @@
-# lifecycle 2.0.0
+# lifecycle 2.1.0
 
 The delivery lifecycle at the depth each task needs: Quick, Standard and Structural/High-risk routes for idea, bootstrap, investigation, spec, design review (structural work only), test-first implementation, PR, CI, deploy check, merge gates, release, observe, incident, postmortem and cleanup. Framework-agnostic.
 

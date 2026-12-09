@@ -4,7 +4,7 @@ description: "Structure native mobile code as one functional core shared by Andr
 argument-hint: "[a native change, a file to place, or a diff]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Shared core, thin shells

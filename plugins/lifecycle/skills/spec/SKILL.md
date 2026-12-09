@@ -4,7 +4,7 @@ description: "Write and get approval for a feature spec — problem and users, d
 argument-hint: "[feature name, MVP id, or spec folder]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Spec

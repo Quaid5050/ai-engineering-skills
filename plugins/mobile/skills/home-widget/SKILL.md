@@ -4,7 +4,7 @@ description: "Add or change a home-screen or lock-screen widget, live activity /
 argument-hint: "[widget, tile or live activity name]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Home-screen widget

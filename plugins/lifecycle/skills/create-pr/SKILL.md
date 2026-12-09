@@ -4,7 +4,7 @@ description: "Open a pull request the reviewer can trust — preconditions, reus
 argument-hint: "[branch | --draft | issue number]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Create PR
@@ -43,7 +43,7 @@ Conflicts → resolve, re-run the affected `pre-commit` checks. Never force-push
 Collect real results — never "tests pass" without output:
 
 - Lint/analyze/test/build output per changed area (counts).
-- Screenshots of changed screens, synthetic data only.
+- Screenshots of changed screens, synthetic data only. For a UI change, the `design-fidelity` evidence (quality plugin): the boards named, a same-size side-by-side and pixel-diff number per changed state, and the list of departures with reasons.
 - A link to the issue's design review comment (feature or non-trivial fix, `design-review`) and how the diff follows it.
 - Device tests (`device-test`, mobile plugin) for changes to background work, notifications, widgets or battery; not done yet → list them as **open** (some projects batch them into one pass before release — their policy in `AGENTS.md`).
 - Performance numbers (`perf-check`, quality plugin) when a budget applies.
@@ -77,6 +77,11 @@ Closes #<issue>
 
 ## Design review
 <link to the issue's design review> — followed / deviations and why
+
+## Design fidelity (UI changes)
+| State | Board | Side-by-side | Diff | Departures |
+|---|---|---|---|---|
+| <state> | <board name> | <image> | <0.4% at tolerance 0.1> | <none, or element — reason> |
 
 ## Code review
 - [ ] Posted and covering the head commit; no open critical or major

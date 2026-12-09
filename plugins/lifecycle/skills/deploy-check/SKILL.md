@@ -4,7 +4,7 @@ description: "Pre-merge scan of a change for what breaks real users after it is 
 argument-hint: "[PR or branch]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Deploy check

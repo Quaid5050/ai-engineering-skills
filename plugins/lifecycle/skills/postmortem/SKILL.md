@@ -4,7 +4,7 @@ description: "Write a blameless postmortem after an incident or any bug where a 
 argument-hint: "[incident slug, issue or description]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Postmortem
