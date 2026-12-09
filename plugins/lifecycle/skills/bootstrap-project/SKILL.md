@@ -4,7 +4,7 @@ description: "Set up a new repository so agents can build it safely from day one
 argument-hint: "[product name or path to the brief]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Bootstrap a project

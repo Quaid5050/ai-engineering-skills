@@ -4,7 +4,7 @@ description: "Build a feature end to end by the shortest route its tier allows â
 argument-hint: "[feature name, MVP id or design frame]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # New feature

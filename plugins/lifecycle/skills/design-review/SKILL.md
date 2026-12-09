@@ -4,7 +4,7 @@ description: "Review a plan before code when the change creates structure — a 
 argument-hint: "[issue number, spec path or plan]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Design review

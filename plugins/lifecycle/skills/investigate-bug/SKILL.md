@@ -4,7 +4,7 @@ description: "Find the root cause of a bug — reproduce it first with a failing
 argument-hint: "[symptom, issue number, error link, or user report]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Investigate bug

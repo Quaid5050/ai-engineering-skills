@@ -4,7 +4,7 @@ description: "Check a PR's merge gates for the exact head commit at its risk tie
 argument-hint: "[PR]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Merge

@@ -4,7 +4,7 @@ description: "Review a diff or PR on any stack at the depth its risk tier needs 
 argument-hint: "[PR number, branch, path, or empty for the current branch]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Code review
@@ -32,7 +32,7 @@ Reuse the task card and tier from `work-context` (foundation plugin). Read the p
 
 The project's rules can require more (for example an independent review of every change); follow them. Never call a self-review independent.
 
-**Short checklist (Quick):** the diff does only what the task says · nothing on a safety, auth, data or contract path changed (if it did, the task is not Quick — re-classify) · builds, lints and the targeted check pass · no secret, debug code or forbidden attribution · user-facing text uses the project's localisation and tokens · docs match the change.
+**Short checklist (Quick):** the diff does only what the task says · nothing on a safety, auth, data or contract path changed (if it did, the task is not Quick — re-classify) · builds, lints and the targeted check pass · no secret, debug code or forbidden attribution · user-facing text uses the project's localisation and tokens · a visual change carries its `design-fidelity` evidence (side-by-side and diff) · docs match the change.
 
 ## 2. Shape first
 
@@ -51,7 +51,7 @@ The first three outrank the rest.
 | 5 | Contract | Contract file changed with the API; generated clients regenerated, never hand-edited; breaking changes versioned; stable error codes. |
 | 6 | Data | Engine-specific locks and rewrites assessed, expand → migrate → contract, constraints match domain limits (`add-migration`). |
 | 7 | Platform & battery | Background work justified and measured; OS limits handled; permission asked after explanation (`background-work`). |
-| 8 | Design & UX | Design tokens, no hard-coded colours or strings, localisation, every designed state built, accessibility labels, reduced motion. |
+| 8 | Design & UX | Design tokens, no hard-coded colours or strings, localisation, every designed state built, accessibility labels, reduced motion. **Visual fidelity** (`design-fidelity`): each changed state names its board, has a same-size side-by-side and a pixel diff under the threshold, and every departure is listed with a reason. A UI change with no such evidence, an unlisted departure, or a screen or state built with no board or approved wireframe is `major`. |
 | 9 | Performance | Any DB, cache or HTTP call in a loop; unbounded queries; missing indexes; I/O under a lock; work on the UI thread. A hot-path change without a measurement is `major` (`perf-check`). |
 | 10 | Observability | New failure modes produce an event or metric someone sees; logs have context but no personal data. |
 | 11 | Simplicity | Less code wins; one owner per rule; no dead code; names say what things are (`engineering-principles` checklist). |
@@ -70,6 +70,7 @@ Review the diff once more for design only — is the code in the right place, an
 4. **Responsibility boundaries:** accidental infrastructure coupling isolated, judged against the project's architecture.
 5. **Validation, secrets, storage homes:** shape checks in the validation unit; each secret its own configuration; files behind the storage port.
 6. **Design evidence (Structural only):** the design review exists for this revision and the code follows it.
+7. **Visual design evidence (any UI change):** the PR has the `design-fidelity` evidence for every changed state; the reviewer opens the boards and checks the departures list against what the side-by-sides show.
 
 Report each check you ran with what was searched. A missing design review blocks only when the tier or the project requires one.
 

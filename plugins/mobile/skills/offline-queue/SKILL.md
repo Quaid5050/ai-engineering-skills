@@ -4,7 +4,7 @@ description: "Build or change a durable on-device outbox that never loses data s
 argument-hint: "[what is queued, or the queue change]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Offline queue

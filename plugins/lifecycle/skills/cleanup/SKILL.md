@@ -4,7 +4,7 @@ description: "Tidy up after a pull request is merged or abandoned — confirm it
 argument-hint: "[PR or branch]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Cleanup

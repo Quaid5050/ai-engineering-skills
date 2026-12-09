@@ -4,7 +4,7 @@ description: "Handle a live production problem — declare severity in the first
 argument-hint: "[what is happening]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Incident

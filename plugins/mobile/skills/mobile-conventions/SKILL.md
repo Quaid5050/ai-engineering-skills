@@ -4,7 +4,7 @@ description: "How a mobile app is structured and written on any stack â€” view â
 argument-hint: "[a change, a file to place, or a diff]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Mobile conventions

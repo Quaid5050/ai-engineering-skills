@@ -13,7 +13,7 @@
       "name": "agents",
       "source": "./plugins/agents",
       "description": "Independent subagents that work from a short brief: architect (design review before code, Structural/High-risk work only), reviewer (diff review at the task's tier, delta re-reviews), tester (fills test gaps, failure paths first).",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "category": "development"
     },
     {
@@ -69,7 +69,7 @@
       "name": "lifecycle",
       "source": "./plugins/lifecycle",
       "description": "The delivery lifecycle at the depth each task needs: Quick, Standard and Structural/High-risk routes for idea, bootstrap, investigation, spec, design review (structural work only), test-first implementation, PR, CI, deploy check, merge gates, release, observe, incident, postmortem and cleanup. Framework-agnostic.",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "category": "development"
     },
     {
@@ -83,7 +83,7 @@
       "name": "mobile",
       "source": "./plugins/mobile",
       "description": "Mobile app architecture, a shared cross-platform core, background work and battery, an offline queue that never loses data, permissions, screens from designs, home-screen widgets and real-device testing. References for Flutter, React Native, Kotlin, Swift and Kotlin Multiplatform.",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "category": "development"
     },
     {
@@ -96,8 +96,8 @@
     {
       "name": "quality",
       "source": "./plugins/quality",
-      "description": "Testing doctrine, TDD, writing tests, code review at the task's tier with a design pass, security and privacy review, accessibility audit, performance checks, static catalogs (one row per case instead of repeated switches) and privacy-safe product analytics. Framework-agnostic, with stack references.",
-      "version": "2.0.0",
+      "description": "Testing doctrine, TDD, writing tests, code review at the task's tier with a design pass, design fidelity (UI matches the design, proven by a side-by-side and a pixel diff), security and privacy review, accessibility audit, performance checks, static catalogs (one row per case instead of repeated switches) and privacy-safe product analytics. Framework-agnostic, with stack references.",
+      "version": "2.1.0",
       "category": "development"
     },
     {
@@ -125,7 +125,7 @@
       "name": "web",
       "source": "./plugins/web",
       "description": "Web front-end conventions (pages, components, tokens, zero-JS by default, CSP, privacy, accessibility, performance budgets) and adding a page test-first. References for React/Next.js and Astro.",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "category": "development"
     }
   ]

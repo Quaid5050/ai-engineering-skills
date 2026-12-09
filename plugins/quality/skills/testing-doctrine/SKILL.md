@@ -4,7 +4,7 @@ description: "Choose meaningful tests by risk, boundaries and observable invaria
 argument-hint: "[test, test file or question]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Testing doctrine

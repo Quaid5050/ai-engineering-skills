@@ -4,7 +4,7 @@ description: "Prepare an issue or direct task with an isolated branch, current c
 argument-hint: "[issue number or URL]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Start work

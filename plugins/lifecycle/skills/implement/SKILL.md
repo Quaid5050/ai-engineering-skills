@@ -4,7 +4,7 @@ description: "Build and verify an approved feature slice, bug fix or maintenance
 argument-hint: "[issue number, spec slice, investigation report, or scoped request]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Implement
@@ -51,7 +51,7 @@ Choose evidence by what changed:
 | Domain / server behaviour | Unit + integration tests through the real entry point; build with warnings as errors |
 | API / auth | Integration tests for allowed **and** forbidden callers; regenerated client compiles; contract drift check green |
 | Data / migration | Applied to a local database; generated SQL read (`add-migration`); data checks (`data-check`) |
-| UI | One test per changed state; screenshots of changed states with synthetic data compared with the design |
+| UI | One test per changed state; `design-fidelity` (quality plugin) evidence per changed state: board named, side-by-side at the board's size with synthetic data, pixel diff under the threshold, departures listed |
 | Platform / background / widgets | Builds for every platform; `device-test` rows on real devices when timing or OS behaviour changed |
 | Safety-critical (the project's list) | A test per failure mode in `testing-doctrine` proving the critical action still happens or the failure is surfaced |
 | Personal data, auth, sharing, uploads | `security-privacy-review`; forbidden-caller and removed-member tests |

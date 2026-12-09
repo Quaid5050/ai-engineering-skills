@@ -4,7 +4,7 @@ description: "How a web front end is structured and written on any framework —
 argument-hint: "[web change, file to place, or diff]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Web conventions

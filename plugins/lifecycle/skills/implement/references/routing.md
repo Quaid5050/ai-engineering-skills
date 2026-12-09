@@ -8,6 +8,7 @@ Open the row for each part the change touches. Load only those skills.
 | Schema | `add-migration` (backend plugin) |
 | Scheduled or background server job, outbound notifications | `add-scheduled-job` (backend plugin) |
 | File uploads and attachments (server side) | `add-file-upload` (backend plugin) + `security-privacy-review` (quality plugin) |
+| Any screen, component or visual change from a design | `design-fidelity` (quality plugin), with the screen skill below |
 | Mobile screen from a design | `design-to-screen` (mobile plugin) |
 | Web app screen (forms, data, auth) | `build-web-screen` (web plugin) |
 | Web content page or section | `add-web-page` (web plugin) |

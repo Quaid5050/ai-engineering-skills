@@ -1,4 +1,4 @@
-# web 2.0.0
+# web 2.1.0
 
 Web front-end conventions (pages, components, tokens, zero-JS by default, CSP, privacy, accessibility, performance budgets) and adding a page test-first. References for React/Next.js and Astro.
 

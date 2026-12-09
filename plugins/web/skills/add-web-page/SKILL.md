@@ -4,7 +4,7 @@ description: "Add a web page or page section test-first on any framework — rea
 argument-hint: "[page or section name, or design reference]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Add web page
@@ -54,7 +54,7 @@ Per `web-conventions`: thin route, a section file per section, typed props, copy
 2. `accessibility-audit` (quality plugin): keyboard, screen reader landmarks, contrast, zoom to 200%, reduced motion.
 3. `perf-check` (quality plugin): the budget (e.g. Lighthouse on throttled mobile), JS/CSS bytes before → after.
 4. CSP and privacy: no new third-party request, only approved hash/nonce-authorized executable code; the built output check passes.
-5. **Compare with the design:** screenshots at the design's widths (and dark mode / RTL if they exist), side by side with the design; fix spacing, sizes, weights and alignment, or note each deliberate difference with its reason in the PR.
+5. **Compare with the design** per `design-fidelity` (quality plugin): screenshots at the design's widths (and dark mode / RTL if they exist), with real fonts, side by side with the design, a pixel diff under the threshold and the measurement table ticked; fix spacing, sizes, weights and alignment, or list each deliberate difference with its reason in the PR.
 
 **Gate:** every test green, budget met, screenshots compared — or the gap is named in the PR.
 

@@ -4,7 +4,7 @@ description: "Investigate a feature before anyone specs or builds it — read th
 argument-hint: "[feature name, MVP id like B2, or design board/frame]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Investigate a feature

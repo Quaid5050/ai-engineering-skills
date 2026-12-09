@@ -4,7 +4,7 @@ description: "File one already-scoped feature slice as an issue with a fixed tem
 argument-hint: "[one-line feature | design frame | --parent <epic> description]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # File feature

@@ -4,7 +4,7 @@ description: "Check the working tree and commit it safely — not on the main br
 argument-hint: "[commit message or scope]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Pre-commit

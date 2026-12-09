@@ -4,7 +4,7 @@ description: "Build a screen of a web app (dashboard, admin, authenticated tool)
 argument-hint: "[screen name, design frame, or spec section]"
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Build a web screen
@@ -58,9 +58,9 @@ Per `web-conventions` §3: a thin route; the screen renders state from its view 
 2. `accessibility-audit` (quality plugin): keyboard-only journey, focus management after dialogs and route changes, announced errors and loading, contrast, zoom 200%.
 3. `perf-check` (quality plugin): bundle size of the route before → after; no request waterfall for the first view.
 4. `security-privacy-review` (quality plugin) when the screen shows personal data: only the fields the screen needs come back from the API.
-5. **Screenshots** of each state at the design's widths, side by side with the design (or the approved wireframe); differences fixed or explained in the PR.
+5. **Design fidelity** (`design-fidelity`, quality plugin): each state at the design's widths, with real fonts, side by side with the design (or the approved wireframe), a pixel diff under the threshold and the measurement table ticked; every remaining difference listed with its reason in the PR.
 
-**Gate:** every state built and tested, budget met, screenshots compared.
+**Gate:** every state built and tested, budget met, side-by-sides and diffs in the PR.
 
 ## Cache and privileged execution boundaries
 

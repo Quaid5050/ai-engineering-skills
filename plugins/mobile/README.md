@@ -1,4 +1,4 @@
-# mobile 2.0.0
+# mobile 2.1.0
 
 Mobile app architecture, a shared cross-platform core, background work and battery, an offline queue that never loses data, permissions, screens from designs, home-screen widgets and real-device testing. References for Flutter, React Native, Kotlin, Swift and Kotlin Multiplatform.
 

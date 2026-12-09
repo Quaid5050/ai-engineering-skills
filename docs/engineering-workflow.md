@@ -68,6 +68,7 @@ bug: file-bug (when tracked) ──► investigate-bug ──► bugfix (design-
 | Review a diff | `code-review` (+ `reviewer` agent) | quality (+ agents) |
 | Review security and privacy | `security-privacy-review` | quality |
 | Check accessibility / performance | `accessibility-audit` / `perf-check` | quality |
+| Build or check UI exactly as the design says (measurements, side-by-side, pixel diff) | `design-fidelity` | quality |
 | Add a product analytics event | `analytics-event` | quality |
 | Structure server code / add an endpoint / change the schema / query data | `backend-conventions` / `add-endpoint` / `add-migration` / `data-check` | backend |
 | Add a scheduled or background server job, or outbound notifications | `add-scheduled-job` | backend |
