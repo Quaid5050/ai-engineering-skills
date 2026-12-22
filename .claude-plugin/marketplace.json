@@ -69,7 +69,7 @@
       "name": "lifecycle",
       "source": "./plugins/lifecycle",
       "description": "The delivery lifecycle at the depth each task needs: Quick, Standard and Structural/High-risk routes for idea, bootstrap, investigation, spec, design review (structural work only), test-first implementation, PR, CI, deploy check, merge gates, release, observe, incident, postmortem and cleanup. Framework-agnostic.",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "category": "development"
     },
     {

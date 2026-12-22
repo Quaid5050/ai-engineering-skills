@@ -4,7 +4,7 @@ description: "Open a pull request the reviewer can trust — preconditions, reus
 argument-hint: "[branch | --draft | issue number]"
 license: MIT
 metadata:
-  version: "2.1.0"
+  version: "2.2.0"
 ---
 
 # Create PR

@@ -1,5 +1,8 @@
 # Changelog
 
+## lifecycle 2.2.0 — 2026-12-22
+- `cleanup` has a caches step: list what finished work left outside its worktree (build caches, dead test containers, idle build daemons, simulator copies, temp files), prove who owns each item, delete only that, and report the space freed. Shared package caches stay by default. Several agent sessions on one machine had filled its disk and memory with these, and test runs slowed down and timed out.
+
 ## quality 2.1.0 — 2026-12-10
 - New `design-fidelity` skill: UI follows the design exactly. Find every board and the flow before UI code, take real measurements from the design source, map values to tokens, build exactly while avoiding the listed drift traps, add a missing board to the design source first, and prove the match with same-size side-by-side images and a pixel diff against a threshold; departures are listed with reasons. References for design sources, web, cross-platform mobile, iOS and Android. Agents had kept inventing visuals while getting the logic right.
 - `code-review`: the design and UX dimension, the Quick checklist and the design pass require `design-fidelity` evidence for UI changes; missing evidence or an unlisted departure is `major`.

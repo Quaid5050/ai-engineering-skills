@@ -4,7 +4,7 @@ description: "Build and verify an approved feature slice, bug fix or maintenance
 argument-hint: "[issue number, spec slice, investigation report, or scoped request]"
 license: MIT
 metadata:
-  version: "2.1.0"
+  version: "2.2.0"
 ---
 
 # Implement
