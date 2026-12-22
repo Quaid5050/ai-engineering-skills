@@ -4,7 +4,7 @@ description: "Turn a raw product idea into a short product brief and an MVP scop
 argument-hint: "[the idea in a few sentences]"
 license: MIT
 metadata:
-  version: "2.1.0"
+  version: "2.2.0"
 ---
 
 # Shape an idea
