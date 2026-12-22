@@ -57,7 +57,7 @@ git worktree list
 
 Stop what was started **for this work** and is no longer needed; ask first if unsure who started it:
 
-- The project's local services (stop without deleting data volumes; deleting volumes only on request).
+- The project's local services (stop without deleting data volumes; deleting volumes only on request, except those of a throwaway test stack).
 - Emulators/simulators started for the work, dev servers, background test runners from this session.
 - **Never touch other projects' containers, services or volumes** on the same machine.
 
